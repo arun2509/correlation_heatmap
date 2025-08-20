@@ -26,4 +26,5 @@ The correlation matrix highlights relationships between key supply chain metrics
 - `correlation.csv` – Correlation matrix values
 - [correlation.csv](https://github.com/user-attachments/files/21900176/correlation.csv)
 - `heatmap.png` – Heatmap visualization with Red-White-Green color scheme
-<img width="500" height="151" alt="heatmap" src="https://github.com/user-attachments/assets/2573ce2e-5795-4024-910e-99c955052b1a" />
+- [heatmap.png](<img width="498" height="411" alt="heatmap" src="https://github.com/user-attachments/assets/b096d011-ccdc-4e15-897c-f5665b5bf507" />)
+
